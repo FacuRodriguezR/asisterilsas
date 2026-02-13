@@ -1,0 +1,68 @@
+<footer class="bg-gray-50 border-t border-gray-200 pt-12 pb-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-10">
+
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-2 mb-4">
+                    <img src="assets/icons/asisteril.svg" alt="Logo" class="h-24 w-auto">
+                    <!-- <span class="text-xl font-bold uppercase tracking-wider text-[#9dbfba]">Asistéril</span> -->
+                </div>
+                <p class="text-sm text-gray-500 italic leading-relaxed">
+                    Líderes en soluciones de esterilización con los más altos estándares de calidad y seguridad
+                    hospitalaria.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-[#7a8bc0] font-bold uppercase text-sm tracking-widest mb-4">Servicios</h3>
+                <ul class="space-y-2">
+                    @for (servicio of servicios; track servicio) {
+                    <li>
+                        <a href="#" class="text-gray-600 hover:text-[#9dbfba] text-sm transition-colors">
+                            {{ servicio }}
+                        </a>
+                    </li>
+                    }
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-[#7a8bc0] font-bold uppercase text-sm tracking-widest mb-4">Empresa</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="text-gray-600 hover:text-[#9dbfba] transition-colors">Sobre Nosotros</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-[#9dbfba] transition-colors">Trayectoria</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-[#9dbfba] transition-colors">Contacto</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-[#9dbfba] transition-colors">Blog</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-[#7a8bc0] font-bold uppercase text-sm tracking-widest mb-4">Contacto</h3>
+                <p class="text-sm text-gray-600 mb-2 font-medium">Ubicación:</p>
+                <p class="text-sm text-gray-500 mb-4">Mendoza, Argentina</p>
+
+                <div class="flex gap-4">
+                    @for (red of redes; track red.nombre) {
+                    <a [href]="red.url" class="text-gray-400 hover:text-[#7a8bc0] transition-transform hover:scale-110">
+                        <span class="sr-only">{{ red.nombre }}</span>
+                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path [attr.d]="red.icono" />
+                        </svg>
+                    </a>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-200 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-xs text-gray-400">
+                © {{ anioActual }} <span class="text-[#5b7bb7] font-semibold">Asistéril</span>. Todos los derechos
+                reservados.
+            </p>
+            <div class="flex gap-6">
+                <a href="#" class="text-xs text-gray-400 hover:underline">Privacidad</a>
+                <a href="#" class="text-xs text-gray-400 hover:underline">Términos</a>
+            </div>
+        </div>
+    </div>
+</footer>
