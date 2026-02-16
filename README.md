@@ -1,59 +1,25 @@
-# Asisterilsas
+# Asistéril SAS - Plataforma de Esterilización Quirúrgica
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
+Este proyecto es la aplicación web oficial de **Asistéril SAS**, una empresa dedicada a la esterilización de elementos quirúrgicos. La plataforma está construida bajo estándares modernos de desarrollo para garantizar velocidad, SEO y una experiencia de usuario impecable en el sector salud.
 
-## Development server
+## 🛠 Tecnologías Utilizadas
 
-To start a local development server, run:
+* **Core:** [Angular 20.3.1](https://angular.dev/) (Utilizando el nuevo Control Flow `@if`, `@for` y Signals).
+* **Estilos:** [Tailwind CSS 4.1](https://tailwindcss.com/) (Motor de alto rendimiento para diseño responsivo).
+* **Renderizado:** **SSR (Server Side Rendering)** con Angular SSR para optimización de carga inicial y SEO.
+* **Servidor:** [Express 5.1](https://expressjs.com/) para la gestión de la capa de servidor.
+* **Calidad de Código:** Prettier integrado para estandarización de estilos.
 
+---
+
+## 🚀 Guía de Instalación (Clonado y Setup)
+
+Si acabas de descargar o clonar este repositorio, sigue estos pasos para configurar tu entorno local:
+
+### 1. Prerrequisitos
+Necesitas tener instalado **Node.js** (se recomienda la versión **v20.x** o superior por compatibilidad con Angular 20).
+
+### 2. Instalar dependencias
+Abre una terminal en la carpeta raíz del proyecto y ejecuta:
 ```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+npm install
