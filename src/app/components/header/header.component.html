@@ -7,8 +7,10 @@
 
             <div class="hidden md:flex items-center space-x-10">
                 <a routerLink="home" class="text-gray-600 hover:text-[#7a8bc0] font-medium transition-colors">Inicio</a>
-                <a routerLink="" class="text-gray-600 hover:text-[#7a8bc0] font-medium transition-colors">Servicios</a>
-                <a routerLink="" class="text-gray-600 hover:text-[#7a8bc0] font-medium transition-colors">Nosotros</a>
+                <a routerLink="services"
+                    class="text-gray-600 hover:text-[#7a8bc0] font-medium transition-colors">Servicios</a>
+                <a routerLink="about-us"
+                    class="text-gray-600 hover:text-[#7a8bc0] font-medium transition-colors">Nosotros</a>
                 <a routerLink="contact"
                     class="bg-[#7a8bc0] text-white px-6 py-2.5 rounded-lg hover:bg-[#6b7ab0] transition-all font-semibold shadow-md">
                     Contacto
@@ -19,9 +21,11 @@
                 <button (click)="toggleMenu()" class="text-[#7a8bc0] p-2 focus:outline-none">
                     <svg class="h-9 w-9" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         @if (!isMenuOpen) {
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
                         } @else {
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M6 18L18 6M6 6l12 12" />
                         }
                     </svg>
                 </button>

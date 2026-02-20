@@ -1,0 +1,67 @@
+<section class="py-16 md:py-30 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-16">
+            <h2 class="text-[#7a8bc0] font-bold text-sm uppercase tracking-[0.3em] mb-2">Sobre Nosotros</h2>
+            <p class="text-3xl md:text-4xl font-extrabold text-gray-800">
+                Comprometidos con la <span class="text-[#9dbfba]">Seguridad Hospitalaria</span>
+            </p>
+            <div class="w-20 h-1 bg-[#9dbfba] mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+
+            <div class="relative group">
+                <div
+                    class="absolute -inset-4 bg-[#7a8bc0]/10 rounded-2xl blur-xl group-hover:bg-[#7a8bc0]/20 transition-all">
+                </div>
+                <div
+                    class="relative bg-white border border-gray-100 p-8 rounded-2xl shadow-xl flex justify-center items-center">
+                    <img src="/assets/icons/asisteril.svg" alt="Asistéril SAS"
+                        class="w-full max-w-sm h-auto transform group-hover:scale-105 transition-transform duration-500">
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold text-[#5b7bb7]">Nuestra Misión</h3>
+                <p class="text-gray-600 leading-relaxed text-lg">
+                    En <span class="font-semibold text-[#9dbfba]">Asistéril</span>, nos especializamos en brindar
+                    soluciones integrales de esterilización. Entendemos que en el ámbito de la salud, la precisión no es
+                    opcional, es vital.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Desde nuestra fundación, hemos trabajado codo a codo con instituciones médicas para garantizar
+                    procesos validados que eliminan cualquier riesgo biológico, permitiendo que los profesionales de la
+                    salud se enfoquen en lo más importante: salvar vidas.
+                </p>
+
+                <div class="pt-4">
+                    <button
+                        class="border-2 border-[#7a8bc0] text-[#7a8bc0] px-8 py-3 rounded-full font-bold hover:bg-[#7a8bc0] hover:text-white transition-all duration-300">
+                        Conoce nuestra trayectoria
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            @for (valor of valores; track valor.titulo) {
+            <div
+                class="p-8 rounded-xl bg-gray-50 border border-transparent hover:border-[#9dbfba] hover:bg-white hover:shadow-lg transition-all duration-300 group">
+                <div
+                    class="w-12 h-12 bg-[#7a8bc0]/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-[#7a8bc0] transition-colors">
+                    <svg class="w-6 h-6 text-[#7a8bc0] group-hover:text-white" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path [attr.d]="valor.icono" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-gray-800 mb-3">{{ valor.titulo }}</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    {{ valor.descripcion }}
+                </p>
+            </div>
+            }
+        </div>
+
+    </div>
+</section>
