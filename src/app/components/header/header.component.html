@@ -1,8 +1,8 @@
 <nav class="bg-white border-b border-gray-100 shadow-sm fixed top-0 left-0 w-full z-50 h-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between h-24">
-            <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer">
-                <img class="h-20 w-auto object-contain" src="/assets/icons/asisteril.svg" alt="Asistéril Logo">
+            <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer" routerLink="/home">
+                <img class="h-32 w-auto object-contain" src="/assets/icons/isologo.svg" alt="Asistéril Logo">
             </div>
 
             <div class="hidden md:flex items-center space-x-10">
@@ -36,10 +36,22 @@
     @if (isMenuOpen) {
     <div class="md:hidden bg-white border-t border-gray-100 shadow-xl">
         <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col items-center">
-            <a href="#" class="w-full text-center py-4 text-gray-600 border-b border-gray-50 font-medium">Inicio</a>
-            <a href="#" class="w-full text-center py-4 text-gray-600 border-b border-gray-50 font-medium">Servicios</a>
-            <a href="#" class="w-full text-center py-4 text-gray-600 border-b border-gray-50 font-medium">Nosotros</a>
-            <a href="#" class="w-full text-center py-4 text-[#7a8bc0] font-bold text-lg">Contacto</a>
+            <a routerLink="home" (click)="toggleMenu()"
+                class="w-full text-center py-4 text-gray-600 border-b border-gray-50 font-medium">
+                Inicio
+            </a>
+            <a routerLink="services" (click)="toggleMenu()"
+                class="w-full text-center py-4 text-gray-600 border-b border-gray-50 font-medium">
+                Servicios
+            </a>
+            <a routerLink="about-us" (click)="toggleMenu()"
+                class="w-full text-center py-4 text-gray-600 border-b border-gray-50 font-medium">
+                Nosotros
+            </a>
+            <a routerLink="contact" (click)="toggleMenu()"
+                class="w-full text-center py-4 text-gray-600 border-b border-gray-50 font-medium">
+                Contacto
+            </a>
         </div>
     </div>
     }

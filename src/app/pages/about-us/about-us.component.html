@@ -1,4 +1,4 @@
-<section class="py-16 md:py-30 bg-white">
+<section class="py-20 md:py-30 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="text-center mb-16">
@@ -17,7 +17,7 @@
                 </div>
                 <div
                     class="relative bg-white border border-gray-100 p-8 rounded-2xl shadow-xl flex justify-center items-center">
-                    <img src="/assets/icons/asisteril.svg" alt="Asistéril SAS"
+                    <img src="/assets/icons/isologo.svg" alt="Asistéril SAS"
                         class="w-full max-w-sm h-auto transform group-hover:scale-105 transition-transform duration-500">
                 </div>
             </div>
@@ -25,26 +25,33 @@
             <div class="space-y-6">
                 <h3 class="text-2xl font-bold text-[#5b7bb7]">Nuestra Misión</h3>
                 <p class="text-gray-600 leading-relaxed text-lg">
-                    En <span class="font-semibold text-[#9dbfba]">Asistéril</span>, nos especializamos en brindar
-                    soluciones integrales de esterilización. Entendemos que en el ámbito de la salud, la precisión no es
-                    opcional, es vital.
+                    En <span class="font-semibold text-[#9dbfba]">Asistéril S.A.S</span>, es una empresa especializada
+                    en la
+                    esterilización tercerizada de productos médicos, comprometida con la seguridad sanitaria, la
+                    excelencia técnica y el cuidado responsable de la salud.
                 </p>
                 <p class="text-gray-600 leading-relaxed">
-                    Desde nuestra fundación, hemos trabajado codo a codo con instituciones médicas para garantizar
-                    procesos validados que eliminan cualquier riesgo biológico, permitiendo que los profesionales de la
-                    salud se enfoquen en lo más importante: salvar vidas.
+                    Brindamos soluciones integrales a clínicas, hospitales, consultorios y centros de salud que
+                    requieren procesos de esterilización confiables, trazables y conforme a la normativa vigente.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Somos la única empresa en la provincia de Mendoza que cuenta con habilitación otorgada por el
+                    Ministerio de Salud para la esterilización tercerizada de productos médicos, lo que garantiza que
+                    nuestros procesos cumplen con los más altos estándares regulatorios y sanitarios exigidos por la
+                    autoridad competente.
                 </p>
 
-                <div class="pt-4">
-                    <button
-                        class="border-2 border-[#7a8bc0] text-[#7a8bc0] px-8 py-3 rounded-full font-bold hover:bg-[#7a8bc0] hover:text-white transition-all duration-300">
-                        Conoce nuestra trayectoria
-                    </button>
-                </div>
+
             </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <h3 class="text-2xl font-bold text-[#5b7bb7]">Nuestros valores</h3>
+
+        <p class="text-gray-600 leading-relaxed pt-4">
+            En ASISTÉRIL entendemos que trabajamos directamente con la salud humana. Por eso nuestros valores no son
+            declarativos: son operativos.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pt-6">
             @for (valor of valores; track valor.titulo) {
             <div
                 class="p-8 rounded-xl bg-gray-50 border border-transparent hover:border-[#9dbfba] hover:bg-white hover:shadow-lg transition-all duration-300 group">
@@ -56,9 +63,7 @@
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-gray-800 mb-3">{{ valor.titulo }}</h4>
-                <p class="text-gray-500 text-sm leading-relaxed">
-                    {{ valor.descripcion }}
-                </p>
+                <p class="text-gray-600 text-sm leading-relaxed">{{ valor.descripcion }}</p>
             </div>
             }
         </div>

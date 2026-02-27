@@ -1,15 +1,27 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component, OnInit } from '@angular/core';
+import { SeoService } from '../../seo.service';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-home',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class HomeComponent {
+export class HomeComponent implements OnInit {
 
-servicios = [
+  constructor(private seo: SeoService) { }
+
+  ngOnInit() {
+    this.seo.generateTags({
+      title: 'Esterilización de Material Quirúrgico en Mendoza',
+      description: 'Asisteril S.A.S.: Especialistas en esterilización por vapor, ETO y plasma. Garantizamos trazabilidad y seguridad biológica.',
+      keywords: 'esterilización mendoza, productos médicos, asisteril, seguridad hospitalaria'
+    });
+  }
+
+  servicios = [
     {
       id: 1,
       nombre: 'Calor Húmedo',
@@ -27,4 +39,4 @@ servicios = [
     }
   ];
 
- }
+}

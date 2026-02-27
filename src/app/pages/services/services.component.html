@@ -9,7 +9,7 @@
                 </p>
             </div>
             <p class="text-gray-500 max-w-sm text-lg">
-                Brindamos soporte integral para clínicas, hospitales y centros odontológicos.
+                En ASISTÉRIL ofrecemos esterilización mediante tecnologías validadas:
             </p>
         </div>
 
@@ -35,42 +35,99 @@
                         {{ item.descripcion }}
                     </p>
 
-                    <div
-                        class="flex items-center gap-2 text-[#9dbfba] font-bold text-xs uppercase tracking-widest cursor-pointer group/link">
-                        <span>Leer más</span>
-                        <svg class="w-4 h-4 transform group-hover/link:translate-x-1 transition-transform" fill="none"
-                            stroke="currentColor" viewBox="0 0 24 24">
-                            <path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round"
-                                stroke-linejoin="round" stroke-width="2" />
-                        </svg>
-                    </div>
+
                 </div>
 
-                @if (item.destacado) {
+                <!-- @if (item.destacado) {
                 <div
                     class="absolute -top-2 -right-2 bg-[#5b7bb7] text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-tighter">
                     Popular
                 </div>
-                }
+                } -->
             </div>
             }
         </div>
 
-        <div class="mt-20 bg-[#7a8bc0] rounded-[3rem] p-8 md:p-12 overflow-hidden relative shadow-2xl">
-            <div
-                class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
-                <div>
-                    <h4 class="text-white text-2xl font-bold mb-2">¿Necesitas un servicio a medida?</h4>
-                    <p class="text-blue-100 opacity-90">Diseñamos planes de esterilización específicos para tu
-                        institución.</p>
-                </div>
-                <button
-                    class="bg-white text-[#7a8bc0] px-10 py-4 rounded-2xl font-bold hover:bg-[#9dbfba] hover:text-white transition-all shadow-lg whitespace-nowrap">
-                    Solicitar Presupuesto
-                </button>
+        <div class="mt-24 border-t border-gray-100 pt-16">
+            <div class="text-center mb-12">
+                <h3 class="text-2xl font-bold text-gray-900">Estándares de Excelencia Operativa</h3>
+                <p class="text-gray-500 mt-2 text-lg">Rigurosidad técnica en cada etapa del proceso</p>
             </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div class="flex flex-col items-center text-center">
+                    <div
+                        class="w-12 h-12 bg-green-50 text-green-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <span class="text-sm font-semibold text-gray-700">Control Biológico y Químico</span>
+                </div>
+
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <span class="text-sm font-semibold text-gray-700">Validación de Ciclos</span>
+                </div>
+
+                <div class="flex flex-col items-center text-center">
+                    <div
+                        class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
+                                stroke-width="2" />
+                        </svg>
+                    </div>
+                    <span class="text-sm font-semibold text-gray-700">Trazabilidad Completa</span>
+                </div>
+
+                <div class="flex flex-col items-center text-center">
+                    <div
+                        class="w-12 h-12 bg-amber-50 text-amber-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"
+                                stroke-width="2" />
+                        </svg>
+                    </div>
+                    <span class="text-sm font-semibold text-gray-700">Registros Documentados</span>
+                </div>
+
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-red-50 text-red-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A10.003 10.003 0 0012 3c1.708 0 3.29.426 4.67 1.17l.045.024M12 11h.01"
+                                stroke-width="2" />
+                        </svg>
+                    </div>
+                    <span class="text-sm font-semibold text-gray-700">Normativas Sanitarias</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-20 bg-[#7a8bc0] rounded-[3rem] p-8 md:p-12 overflow-hidden relative shadow-2xl">
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="max-w-xl text-center md:text-left">
+                    <h4 class="text-white text-2xl font-bold mb-3">Atención Personalizada para Instituciones</h4>
+                    <p class="text-blue-100/90 text-lg leading-relaxed">
+                        Si requiere asesoría técnica o un plan de servicios adaptado a las necesidades específicas de su
+                        centro de salud, nuestro equipo está a su disposición.
+                    </p>
+                </div>
+                <a href="https://wa.me/5492614196167" target="_blank"
+                    class="inline-block bg-white text-[#7a8bc0] px-10 py-4 rounded-xl font-bold hover:bg-gray-50 transition-all shadow-lg whitespace-nowrap border-b-4 border-gray-200 active:border-b-0 active:translate-y-1">
+                    Contactate con nosotros
+                </a>
+            </div>
+
             <div
-                class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-64 h-64 bg-white/10 rounded-full blur-3xl">
+                class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-64 h-64 bg-white/5 rounded-full blur-3xl">
             </div>
             <div
                 class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-64 h-64 bg-black/5 rounded-full blur-3xl">
